@@ -1,6 +1,5 @@
 import NavPage from "./NavPage";
 import { useState } from "react";
-import { NavLink } from "react-router-dom";
 import { HamburgerDisabledIcon } from "../image/Image";
 
 export default function NavBar() {
@@ -25,13 +24,13 @@ export default function NavBar() {
           {/* <!-- Desktop Nav --> */}
           <div className="hidden items-center space-x-14 lg:flex">
             <span>
-              <NavLink to="/docs">Docs</NavLink>
+              <a href="#tokenomics">Docs</a>
             </span>
             <span>
-              <NavLink to="/explore">Explore</NavLink>
+              <a href="#genesis">Explore</a>
             </span>
             <span>
-              <NavLink to="/community">Community</NavLink>
+              <a href="#community">Community</a>
             </span>
             <button className="nav-btn">Connect wallet</button>
           </div>

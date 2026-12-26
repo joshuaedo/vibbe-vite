@@ -18,21 +18,21 @@ export default function NavPage({ toggleNavPage }) {
       <div className="relative h-full">
         <HamburgerEnabledIcon toggleNavPage={toggleNavPage} />
         <div className="grid h-full grid-cols-1 place-content-center space-y-4 pl-5 pt-12 text-4xl font-bold">
-          <Link className="nav-link" to="/">
+          <Link className="nav-link" to="/" onClick={toggleNavPage}>
             Home
           </Link>
-          <Link className="nav-link" to="/docs">
+          <a className="nav-link" href="#tokenomics" onClick={toggleNavPage}>
             Docs
-          </Link>
-          <Link className="nav-link" to="/explore">
+          </a>
+          <a className="nav-link" href="#genesis" onClick={toggleNavPage}>
             Explore
-          </Link>
-          <Link className="nav-link" to="/community">
+          </a>
+          <a className="nav-link" href="#community" onClick={toggleNavPage}>
             Community
-          </Link>
-          <Link className="nav-link" to="/wallet">
+          </a>
+          <button className="nav-link text-left" onClick={toggleNavPage}>
             Connect wallet
-          </Link>
+          </button>
         </div>
       </div>
     </motion.div>
